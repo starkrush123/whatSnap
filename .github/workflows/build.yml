@@ -18,8 +18,8 @@ permissions:
   contents: read
 jobs:
   build-windows:
-    # Forks of this repository don't run it (and don't email their owners failures).
-    if: github.repository_owner == 'aryanchoudharypro'
+    # Run Windows builds on upstream and this fork.
+    if: github.repository_owner == 'aryanchoudharypro' || github.repository_owner == 'starkrush123'
     # arm64 builds natively on GitHub's Windows arm64 runner; its packages are named -arm64.
     strategy:
       fail-fast: false
